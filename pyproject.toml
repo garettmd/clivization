@@ -17,6 +17,6 @@ clivization = "clivization.__main__:main"
 
 [dependency-groups]
 dev = [
-    "pytest>=8.0",
+    "pytest>=9.0.3",
     "textual-dev>=1.0",
 ]
